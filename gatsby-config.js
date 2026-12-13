@@ -10,7 +10,7 @@ module.exports = {
   siteMetadata: {
     title: `Luong Phat Nguyen`,
     siteUrl: `https://lphatnguyen.github.io`,
-    description: `Luong Phat Nguyen — PhD in Computer Vision and AI Research Scientist at Rizlum AI, working on multimodal LLMs and real-time voice AI.`,
+    description: `Luong Phat Nguyen — PhD in AI and AI Research Scientist at Rizlum AI, working on multimodal LLMs and real-time voice AI.`,
     image: `/profile.jpg`,
   },
   trailingSlash: `never`,

@@ -36,7 +36,7 @@ const news = [
     color: `#f09228`,
     text: (
       <>
-        Paper on dynamic texture classification with probabilistic motifs published at ICPR 2022 (Montréal).
+        Paper on dynamic texture classification with probabilistic motifs published at ICPR 2022.
       </>
     ),
   },
@@ -58,14 +58,15 @@ const publications = [
     authors: `L.P. Nguyen, H. Abdelkawy, A. Othmani`,
     venue: `IEEE International Conference on Image Processing (ICIP)`,
     year: `2025`,
+    extra: `pp. 1432–1437`,
     links: [],
   },
   {
     title: `Efficient Dynamic Texture Classification with Probabilistic Motifs`,
-    authors: `L.P. Nguyen, J. Mille, D. Li, D. Conte, N. Ragot`,
+    authors: `L.P. Nguyen, J. Mille, D.H. Li, D. Conte, N. Ragot`,
     venue: `International Conference on Pattern Recognition (ICPR)`,
     year: `2022`,
-    extra: `Montréal, Québec`,
+    extra: `pp. 564–570`,
     links: [
       { label: `Paper`, icon: `pdf`, url: `https://hal.archives-ouvertes.fr/hal-03700841/document` },
       { label: `Code`, icon: `github`, url: `https://github.com/lphatnguyen/proba_seq_mining` },
@@ -81,10 +82,10 @@ const publications = [
   },
   {
     title: `An Efficient Design of a Machine Learning-Based Elderly Fall Detector`,
-    authors: `L.P. Nguyen, M. Saleh, R.L.B. Jeannès`,
+    authors: `L.P. Nguyen, M. Saleh, R. Le Bouquin Jeannès`,
     venue: `International Conference on IoT Technologies for HealthCare (HealthyIoT)`,
     year: `2017`,
-    extra: `pp. 34–41`,
+    extra: `Springer, pp. 34–41`,
     links: [],
   },
 ]
@@ -146,17 +147,18 @@ const IndexPage = () => (
       </div>
       <div className="intro-text">
         <h1>Luong Phat Nguyen</h1>
-        <p className="tagline">AI Research Scientist · Multimodal LLMs · Voice AI · Computer Vision</p>
+        <p className="tagline">PhD in AI · AI Research Scientist · Multimodal LLMs &amp; Voice AI</p>
         <p>
           I am an AI Research Scientist at <a href="https://rizlum.ai">Rizlum AI</a> in Paris, where I build
-          multimodal models for document understanding and real-time speech-to-speech conversational agents with
-          sub-second latency.
+          multimodal document-understanding models and real-time voice AI, including proprietary speech-to-text and
+          text-to-speech models with sub-200&nbsp;ms latency.
         </p>
         <p>
-          Previously, I worked on multimodal LLMs as a postdoctoral researcher at Toyota Motor Europe and LISSI, and
-          on image recognition and on-device iOS algorithms at <a href="https://traxretail.com">Trax Retail</a>. I
-          hold a PhD in Computer Vision from the University of Tours (
-          <a href="https://lifat.univ-tours.fr/">LIFAT</a>) and an engineering degree from INSA Centre Val de Loire.
+          I have over 8 years of R&amp;D experience, from academic research to industrial deployment. Previously, I
+          worked on multimodal LLMs as a postdoctoral researcher at Toyota Motor Europe and LISSI, and on image
+          recognition and on-device iOS algorithms at <a href="https://traxretail.com">Trax Retail</a>. I hold a PhD
+          in AI from the University of Tours (<a href="https://lifat.univ-tours.fr/">LIFAT</a>) and an engineering
+          degree from INSA Centre Val de Loire.
         </p>
       </div>
     </header>
@@ -188,14 +190,15 @@ const IndexPage = () => (
       <div className="research-item">
         <h3>Multimodal large language models and real-time conversational AI</h3>
         <p>
-          At Rizlum AI, I investigate multimodal-model systems for document understanding, the post-training of
-          language models with on-policy optimisation methods, and real-time speech-to-speech conversational agents.
-          The latter combine in-house Speech-to-Text and Text-to-Speech models, each operating below 200&nbsp;ms, into
-          a dialogue pipeline whose end-to-end response latency remains under one second.
+          At Rizlum AI, I investigate multimodal models for document understanding in regulated domains such as
+          insurance and health care, the post-training of language models with on-policy optimisation methods,
+          synthetic data generation and identity-data anonymisation, and real-time speech-to-speech conversational
+          agents. The latter are built on in-house Speech-to-Text and Text-to-Speech models operating below
+          200&nbsp;ms, which enable low-latency spoken dialogue without reliance on third-party voice APIs.
         </p>
         <p>
-          This work builds on my postdoctoral research at Toyota Motor Europe and LISSI, where I analysed large-scale
-          multimodal corpora (VQA, Conceptual Captions), designed and trained multimodal LLMs based on both
+          This work builds on my postdoctoral research at Toyota Motor Europe and LISSI, where I built large-scale
+          multimodal training pipelines (VQA, Conceptual Captions), designed and trained multimodal LLMs based on both
           Transformer and state-space (Mamba) architectures, and developed an emotionally intelligent conversational
           agent. A component of this research, the fusion of visual and textual cues for dynamic facial expression
           recognition, led to <i>EmoMamba</i> (ICIP 2025).
@@ -227,7 +230,9 @@ const IndexPage = () => (
           </li>
         </ol>
         <p>
-          This work produced a trajectory-based representation combined with deep features for classifying
+          To cope with the scarcity of annotated data, I designed lightweight video classification architectures
+          (R(2+1)D, R3D, LSTM and Vision Transformer variants) and exploited optical-flow estimation (FlowNet2,
+          PWC-Net) together with sequential pattern mining. This work produced a trajectory-based representation combined with deep features for classifying
           liquid–gas flows under forced oscillation (VISAPP 2020), and an efficient dynamic texture classification
           method based on probabilistic sequential motifs (ICPR 2022).
         </p>
@@ -263,28 +268,56 @@ const IndexPage = () => (
       <ul className="cv-list">
         <li>
           <span className="cv-when">2025 – present</span>
-          <span>
+          <div>
             <strong>AI Research Scientist</strong>, <a href="https://rizlum.ai">Rizlum AI</a>, Paris
-          </span>
+            <ul className="cv-points">
+              <li>
+                Multimodal document-understanding models for insurers and health mutuals: over 95% correct
+                extraction, in a few seconds per document.
+              </li>
+              <li>
+                Proprietary Speech-to-Text and Text-to-Speech models (sub-200&nbsp;ms latency), replacing
+                third-party voice APIs.
+              </li>
+              <li>
+                Real-time speech-to-speech voice agent for an insurance client: 80% of phone membership sign-ups
+                automated.
+              </li>
+              <li>Synthetic data generation and identity-data anonymisation, on par with real data.</li>
+            </ul>
+          </div>
         </li>
         <li>
           <span className="cv-when">2024 – 2025</span>
-          <span>
+          <div>
             <strong>Postdoctoral Researcher in LLMs</strong>, Toyota Motor Europe &amp; LISSI, Paris
-          </span>
+            <ul className="cv-points">
+              <li>Vision-language multimodal LLMs (Mamba and Transformer architectures).</li>
+              <li>Large-scale multimodal training pipelines (VQA, Conceptual Captions).</li>
+              <li>Emotionally intelligent conversational agent; related work published at IEEE ICIP 2025.</li>
+            </ul>
+          </div>
         </li>
         <li>
           <span className="cv-when">2021 – 2024</span>
-          <span>
+          <div>
             <strong>AI Research Scientist</strong>, <a href="https://traxretail.com">Trax Retail</a>, Paris
-          </span>
+            <ul className="cv-points">
+              <li>On-shelf product recognition models: over 95% accuracy across more than 500 SKUs.</li>
+              <li>Real-time on-device algorithms in a Swift iOS SDK (CoreML, ARKit, SceneKit).</li>
+              <li>Real-time share-of-shelf computation: under 1% error and under 200&nbsp;ms latency.</li>
+            </ul>
+          </div>
         </li>
         <li>
           <span className="cv-when">2018 – 2021</span>
-          <span>
-            <strong>PhD Candidate in Computer Vision</strong>, <a href="https://lifat.univ-tours.fr/">LIFAT</a>,
-            University of Tours
-          </span>
+          <div>
+            <strong>PhD Candidate in AI</strong>, <a href="https://lifat.univ-tours.fr/">LIFAT</a>, University of
+            Tours
+            <ul className="cv-points">
+              <li>Deep learning for spatio-temporal video patterns: 2 publications (ICPR, VISAPP).</li>
+            </ul>
+          </div>
         </li>
       </ul>
     </Section>
@@ -294,7 +327,8 @@ const IndexPage = () => (
         <li>
           <span className="cv-when">2018 – 2021</span>
           <span>
-            <strong>PhD in Computer Vision</strong>, University of Tours (LIFAT) — advised by{" "}
+            <strong>PhD in Artificial Intelligence</strong>, University of Tours (LIFAT). Thesis:{" "}
+            <i>Extraction and characterisation of spatio-temporal patterns in videos</i>. Advised by{" "}
             <a href="https://julien-mille.gitlab.io/www/">Julien Mille</a>, Nicolas Ragot, Dominique Li and Donatello
             Conte
           </span>
@@ -313,7 +347,7 @@ const IndexPage = () => (
       <ul className="cv-list">
         <li>
           <span className="cv-when">2020</span>
-          <span>Neural Networks — Deep Learning (lectures and labs), 5th year, Polytech Tours</span>
+          <span>Neural Networks — Deep Learning (lectures and labs), 5th year, Polytech Tours, University of Tours</span>
         </li>
         <li>
           <span className="cv-when">2019 – 2020</span>
@@ -340,7 +374,7 @@ const IndexPage = () => (
     </Section>
 
     <Section id="languages" title="Languages">
-      <p>English (fluent), French (fluent, professional), Vietnamese (native).</p>
+      <p>English (fluent, advanced), French (fluent, professional), Vietnamese (native).</p>
     </Section>
 
     <footer>
