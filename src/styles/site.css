@@ -1,0 +1,264 @@
+/* Academic one-page layout, in the style of Jon Barron's website. */
+
+:root {
+  --link: #1772d0;
+  --accent: #f09228;
+  --text: #222;
+  --muted: #555;
+  --rule: rgb(210, 210, 210);
+  --bg: #f9f9f9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Lato", Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: var(--accent);
+}
+
+strong {
+  font-weight: 700;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 2.5%;
+}
+
+/* ---------- Header ---------- */
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 0 2.5%;
+}
+
+.intro-photo {
+  flex: 0 0 24%;
+}
+
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10%;
+}
+
+.intro-text {
+  flex: 1;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 0.6rem;
+}
+
+.intro-text p {
+  margin: 0 0 0.7rem;
+  text-align: justify;
+}
+
+/* ---------- Sections ---------- */
+
+hr {
+  margin: 1.6rem 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+section {
+  padding: 0 2.5%;
+  scroll-margin-top: 1rem;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+
+section p {
+  margin: 0 0 0.8rem;
+  text-align: justify;
+}
+
+.research-item {
+  margin-top: 1.2rem;
+}
+
+.research-item ol {
+  margin: 0 0 0.8rem;
+  padding-left: 1.4rem;
+}
+
+.research-item li {
+  margin-bottom: 0.35rem;
+}
+
+/* ---------- News timeline ---------- */
+
+.timeline {
+  border-left: 3px solid #ddd;
+  margin-left: 12px;
+  padding: 0.3rem 0 0.3rem 20px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 0.7rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -27.5px;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.timeline-date {
+  display: inline-block;
+  min-width: 64px;
+  margin-right: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #fff;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 8pt;
+  text-align: center;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+
+/* ---------- Publications ---------- */
+
+.pub {
+  margin-bottom: 1.3rem;
+}
+
+.pub-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.pub-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 4px 9px;
+  border-radius: 5px;
+  background-color: var(--link);
+  color: #fff;
+  font-size: 13px;
+}
+
+.pub-button:hover,
+.pub-button:focus {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.pub-button svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ---------- CV-style lists ---------- */
+
+.cv-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cv-list li {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.cv-when {
+  flex: 0 0 110px;
+  color: var(--muted);
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: small;
+  color: var(--muted);
+}
+
+footer a {
+  font-size: small;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+  .intro {
+    flex-direction: column;
+  }
+
+  .intro-photo {
+    flex-basis: auto;
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+
+  .intro-text p,
+  section p {
+    text-align: left;
+  }
+
+  .cv-list li {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .cv-when {
+    flex-basis: auto;
+  }
+}

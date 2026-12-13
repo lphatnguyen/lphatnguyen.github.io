@@ -1,11 +1,15 @@
 import * as React from "react"
-import Layout from "@lekoarts/gatsby-theme-minimal-blog/src/components/layout"
+import Seo from "../components/seo"
 
 const NotFound = () => (
-  <Layout>
-    <h1>404 - Page Not Found</h1>
-    <p>Unfortunately we couldn't find what you were looking for :(</p>
-  </Layout>
+  <main className="page">
+    <h1>404 — Page not found</h1>
+    <p style={{ textAlign: `center` }}>
+      Unfortunately, this page does not exist. <a href="/">Return to the home page</a>.
+    </p>
+  </main>
 )
 
 export default NotFound
+
+export const Head = () => <Seo title="Page not found" />
