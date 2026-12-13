@@ -146,24 +146,17 @@ const IndexPage = () => (
       </div>
       <div className="intro-text">
         <h1>Luong Phat Nguyen</h1>
+        <p className="tagline">AI Research Scientist · Multimodal LLMs · Voice AI · Computer Vision</p>
         <p>
-          I am an AI Research Scientist at <a href="https://rizlum.ai">Rizlum AI</a> in Paris, where I work on
-          multimodal-model systems for document analysis, contribute to an AI training and agent platform, and
-          research and build speech-to-speech conversational AI systems with sub-second latency.
+          I am an AI Research Scientist at <a href="https://rizlum.ai">Rizlum AI</a> in Paris, where I build
+          multimodal models for document understanding and real-time speech-to-speech conversational agents with
+          sub-second latency.
         </p>
         <p>
-          Previously, I was a Postdoctoral Researcher in LLMs at Toyota Motor Europe and LISSI, working on multimodal
-          dataset analysis, multimodal LLM design and an emotionally intelligent agent, and an AI Research Scientist
-          at <a href="https://traxretail.com">Trax Retail</a>, where I built deep learning models for image
-          recognition and real-time on-device algorithms for iOS.
-        </p>
-        <p>
-          I received my PhD in Computer Vision from the{" "}
-          <a href="https://lifat.univ-tours.fr/">Laboratory of Fundamental and Applied Computer Science of Tours</a>{" "}
-          (LIFAT), under the supervision of <a href="https://julien-mille.gitlab.io/www/">Julien Mille</a>, Nicolas
-          Ragot, Dominique Li and Donatello Conte, and my engineering degree from INSA Centre Val de Loire. During my
-          engineering studies (2015–2018), I completed internships at the Laboratory of Signal and Image Processing
-          (Rennes) and at RF-Track, working on embedded software, signal processing and machine learning.
+          Previously, I worked on multimodal LLMs as a postdoctoral researcher at Toyota Motor Europe and LISSI, and
+          on image recognition and on-device iOS algorithms at <a href="https://traxretail.com">Trax Retail</a>. I
+          hold a PhD in Computer Vision from the University of Tours (
+          <a href="https://lifat.univ-tours.fr/">LIFAT</a>) and an engineering degree from INSA Centre Val de Loire.
         </p>
       </div>
     </header>
@@ -301,7 +294,9 @@ const IndexPage = () => (
         <li>
           <span className="cv-when">2018 – 2021</span>
           <span>
-            <strong>PhD in Computer Vision</strong>, University of Tours (LIFAT)
+            <strong>PhD in Computer Vision</strong>, University of Tours (LIFAT) — advised by{" "}
+            <a href="https://julien-mille.gitlab.io/www/">Julien Mille</a>, Nicolas Ragot, Dominique Li and Donatello
+            Conte
           </span>
         </li>
         <li>

@@ -81,7 +81,6 @@ h1 {
 
 .intro-text p {
   margin: 0 0 0.7rem;
-  text-align: justify;
 }
 
 /* ---------- Sections ---------- */
@@ -261,4 +260,10 @@ footer a {
   .cv-when {
     flex-basis: auto;
   }
+}
+
+.intro-text .tagline {
+  margin: -0.3rem 0 0.9rem;
+  text-align: center;
+  color: var(--muted);
 }
